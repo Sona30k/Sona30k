@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Full Stack & DSA projects<br><br>👯 I’m looking to collaborate on Open Source and Web Development projects<br><br>🌱 I’m currently learning  DevOps<br><br>💬 Ask me about C++, DSA, React, Node.js<br><br>⚡ Fun fact: I think I'm Funny ☕
+🔭 I’m currently working on Full Stack & DSA projects<br><br>🌱 I’m currently learning LLM Applications and RAG pipelines<br><br>💬 Ask me about C++, DSA, React, Node.js<br><br>⚡ Fun fact: I think I'm Funny ☕
 
 
 ## 🌐 Socials:
